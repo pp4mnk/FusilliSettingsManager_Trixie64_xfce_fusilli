@@ -64,4 +64,3 @@ El objetivo principal de este proyecto es mantener vivo Fusilli, modernizar sus 
 | Distribution        | PET + Source Code        |
 | Languages           | English / Español        |
 
-**Development status / Estado del desarrollo:** Configuration, backup, restoration and packaging tests have been completed successfully. Full graphical operation and installation on a real Puppy Linux system remain to be validated. / Las pruebas de configuración, copias de seguridad, restauración y empaquetado se han superado. Queda pendiente validar completamente el funcionamiento gráfico y la instalación en un sistema Puppy Linux real.
