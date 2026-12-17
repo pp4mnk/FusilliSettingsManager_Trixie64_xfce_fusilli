@@ -1,0 +1,34 @@
+Plugin	Type	Action	Option	Binding	Active	Source
+core	key	Cerrar ventana	close_window_key	<Alt>F4	True	XML
+core	button	Elevar ventana	raise_window_button	<Control>Button6	True	XML
+core	button	Bajar ventana	lower_window_button	<Alt>Button6	True	XML
+core	key	Desmaximizar ventana	unmaximize_window_key	<Alt>F5	True	XML
+core	key	Minimizar ventana	minimize_window_key	<Alt>F9	True	XML
+core	key	Maximizar ventana	maximize_window_key	<Alt>F10	True	XML
+core	button	Menú de ventanas	window_menu_button	<Alt>Button3	True	XML
+core	key	Menú de ventanas	window_menu_key	<Alt>space	True	XML
+core	key	Mostar escritorio	show_desktop_key	<Control><Alt>d	True	XML
+core	key	Activar o desactivar ventana con sombra	toggle_window_shaded_key	<Control><Alt>s	True	XML
+cube	key	Desplegar	unfold_key	<Control><Alt>Down	True	XML
+expo	key	Expo key	expo_key	<Super>q	True	XML
+ezoom	button	Zoom In Button	zoom_in_button	<Super>Button4	True	XML
+ezoom	button	Zoom Out Button	zoom_out_button	<Super>Button5	True	XML
+ezoom	button	Zoom Box Button	zoom_box_button	<Super>Button2	True	XML
+ezoom	key	Fit zoomed area to window	fit_to_window_key	<Super>r	True	XML
+move	button	Iniciar movimiento de ventana	initiate_button	<Alt>Button1	True	XML
+move	key	Toggle Window Move	initiate_key	<Alt>F7	True	XML
+opacify	key	Toggle Opacify	toggle_key	<Super>o	True	XML
+resize	button	Iniciar cambio de tamaño de ventanas	initiate_button	<Alt>Button2	True	XML
+resize	key	Toggle Window Resize	initiate_key	<Alt>F8	True	XML
+ring	key	Next Window	next_key	<Super>Tab	True	XML
+ring	key	Previous Window	prev_key	<Super><Shift>Tab	True	XML
+ring	key	Next Window (All Workspaces)	next_all_key	<Super><Alt>Tab	True	XML
+ring	key	Previous Window (All Workspaces)	prev_all_key	<Super><Shift><Alt>Tab	True	XML
+rotate	button	Iniciar	initiate_button	<Control><Alt>Button1	True	XML
+rotate	key	Rotate Left Key	rotate_left_key	<Control><Alt>Left	True	XML
+rotate	key	Rotate Right Key	rotate_right_key	<Control><Alt>Right	True	XML
+rotate	key	Girar a la izquierda con ventana	rotate_left_window_key	<Control><Alt><Shift>Left	True	XML
+rotate	key	Girar a la derecha con ventana	rotate_right_window_key	<Control><Alt><Shift>Right	True	XML
+scale	edge	Iniciar selector de ventanas	initiate_edge	"""TopRight"""	True	metadata default
+scale	key	Iniciar selector de ventanas	initiate_key	<Shift><Alt>Up	True	XML
+wobbly	key	Solapar ventanas	snap_key	<Shift>	True	XML
